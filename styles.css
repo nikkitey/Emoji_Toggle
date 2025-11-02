@@ -1,0 +1,25 @@
+/* Center everything for a quick demo */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #faf7ff;
+}
+
+/* Base emoji styling */
+.emoji {
+  font-size: 10rem;
+  line-height: 1;
+  cursor: pointer;
+  user-select: none;
+  transition: transform .15s ease;
+}
+.emoji:active { transform: scale(.98); }
+
+/* Show/Hide via classes */
+.close, .open { display: none; }
+.active { display: block; }
